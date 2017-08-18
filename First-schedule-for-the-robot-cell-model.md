@@ -1,1 +1,1 @@
-![](https://ibb.co/gtJCp5)
+![schedule_robotcell](https://user-images.githubusercontent.com/28197215/29465795-c7152b96-843a-11e7-9d4b-716cd658404e.jpeg)
