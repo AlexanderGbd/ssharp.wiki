@@ -5,4 +5,4 @@
 ![notizen2](https://user-images.githubusercontent.com/28197215/29511354-47167f18-865f-11e7-874b-e5231c04f5d8.jpeg)
 
 # Scribbling-paper1
-![schmierblatt](https://user-images.githubusercontent.com/28197215/29511471-9302b252-865f-11e7-9462-c7de1652dbd9.jpeg)
+![schmierblatt](https://user-images.githubusercontent.com/28197215/29511587-dccfbd12-865f-11e7-8cd0-f8ee11d01dfb.jpeg)
