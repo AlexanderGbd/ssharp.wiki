@@ -43,3 +43,4 @@ o	Fault activation results in fault effects that change the internal state or be
 Once the individual components constituting a model have been modeled, they have to be composed together into a ModelBase instance, which can subsequently be analyzed with S#. Models contain a set of root components that constitute the environment of the analyzed system as well as the actual analyzed system itself. Models can be composed together using arbitrary C# code.
 -	S# models are classes derived from ModelBase
 -	
+...to be continued
