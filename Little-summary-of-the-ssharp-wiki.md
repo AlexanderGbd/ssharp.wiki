@@ -1,6 +1,6 @@
 # Ssharp wiki-summary: Modeling 
 ## Word-file:
-[Summary.docx](https://github.com/JochenBoellmann/Team_8-Softwareprojekt/files/1245022/Summary.docx)
+[Summary.docx](https://github.com/JochenBoellmann/Team_8-Softwareprojekt/files/1245314/Summary.docx)
 (The file includes the summary below)
 ## Summary:
 ### Components:
@@ -42,5 +42,4 @@ Can be virtual, abstract
 ### Models:
 Once the individual components constituting a model have been modeled, they have to be composed together into a ModelBase instance, which can subsequently be analyzed with S#. Models contain a set of root components that constitute the environment of the analyzed system as well as the actual analyzed system itself. Models can be composed together using arbitrary C# code.
 -	S# models are classes derived from ModelBase
--	
-...to be continued
+-	Models often define a set of constant values that parameterize certain aspects of the model's components
