@@ -1,6 +1,6 @@
 ## Current tasks:
 
-- Test, bei dem mittendrin mal ein Fault auftritt
-- DynObstacle dynamisch machen
-- Verfeinern: Beim Sensor evtl. schon beachten, dass er immer genauer wird, je näher er am Ziel ist bzw ungenauer je weiter er weg ist (Rauschen drauflegen mit Abhängigkeiten (switch/case))
-- Visualisierung erstellen
+- Test, where a fault occurs in the middle of a program execution
+- Make DynObstacle dynamic
+- Refine: Add Sensor, camera etc. And perhaps, consider the sensor's accuracy the closer (more accurate) or the farther away (less accurate) it is to an object (Add noise with dependencies (switch/case))
+- Create visualization
