@@ -5,4 +5,4 @@
 ![schedule2 0](https://user-images.githubusercontent.com/28197215/29511238-d62a9154-865e-11e7-84e3-83e3192c9541.jpeg)
 
 # First visualization - schedule
-![visualization1 0](https://user-images.githubusercontent.com/28197215/30584120-15510044-9d29-11e7-805a-be384cdf65f3.png)
+![visualization1 0](https://user-images.githubusercontent.com/28197215/30901612-d2af4c14-a368-11e7-9190-0d8a35e0b072.png)
